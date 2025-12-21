@@ -1,6 +1,6 @@
 # Brayan | Ingeniería de Software
 
-Estudiante de **Ingeniería de Software** con enfoque en fundamentos sólidos de programación, control de versiones y aprendizaje continuo orientado a proyectos.
+Estudiante de **Ingeniería de Software** con enfoque en fundamentos sólidos de programación, control de versiones y busqueda de progresión en el area de programación extracurricular.
 
 ---
 
@@ -14,10 +14,11 @@ Trabajo bajo un enfoque práctico, documentando procesos y aplicando buenas prá
 ## Habilidades técnicas
 
 **Lenguajes**
-- Python  
-- C++  
-- Java  
-- HTML  
+- Python
+    -Numpy
+    -Pandas 
+- HTML
+- JavaScript
 
 **Herramientas**
 - Git
@@ -29,9 +30,8 @@ Trabajo bajo un enfoque práctico, documentando procesos y aplicando buenas prá
 ## Formación y aprendizaje continuo
 
 - Control de versiones con Git y GitHub (completado)
-- Machine Learning – *ML for Beginners (Microsoft)*
 - Fundamentos de programación y estructuras lógicas
-- Buenas prácticas de desarrollo y documentación
+- Curso sobre Analisis de Datos(Google)
 
 ---
 
@@ -43,7 +43,7 @@ Trabajo bajo un enfoque práctico, documentando procesos y aplicando buenas prá
 - **Prácticas y flujos de trabajo con Git y GitHub**  
   Uso de ramas, merges y control de versiones aplicado a proyectos.
 
-- **Proyectos introductorios de Machine Learning** *(en desarrollo)*
+
 
 ---
 
@@ -55,7 +55,7 @@ Desarrollar una base técnica sólida durante la carrera, construir un portafoli
 
 ## Contacto
 
-- GitHub: **[tu-usuario]**
+-Gmail: Brayanrojasmunoz78@gmail.com
 
 
 <!--
